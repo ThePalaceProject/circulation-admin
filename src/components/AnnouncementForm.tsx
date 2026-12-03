@@ -25,6 +25,8 @@ export default class AnnouncementForm extends React.Component<
     super(props);
     this.updateStartDate = this.updateStartDate.bind(this);
     this.updateEndDate = this.updateEndDate.bind(this);
+    this.add = this.add.bind(this);
+    this.cancel = this.cancel.bind(this);
     const [start, finish] = this.getDefaultDates();
     this.state = {
       content: this.props.content || "",
@@ -152,13 +154,13 @@ export default class AnnouncementForm extends React.Component<
           description="If no expiration date is chosen, the default expiration date is 2 months from the start date."
         />
         <Button
-          callback={(e) => this.add(e)}
+          callback={this.add}
           content="Add"
           className="inline left-align"
           disabled={shouldDisable()}
         />
         <Button
-          callback={(e) => this.cancel(e)}
+          callback={this.cancel}
           content="Cancel"
           className="inline left-align"
         />

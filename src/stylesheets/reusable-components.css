@@ -1,8 +1,9 @@
-/* Copied from library-simplified-reusable-components 1.3.18
-   (dist/reusable-components.css), without the rules for its Header and Tabs
-   components or for classes that this app does not use. It styles the
-   components in src/components/compat/. Some rules, such as those for `form`,
-   `.btn`, and `.visuallyHidden`, also apply to the rest of the app. */
+/* Copied from library-simplified-reusable-components 1.3.18, without the
+   rules for its Header and Tabs components or for classes that this app does
+   not use. It styles the components in src/components/compat/. Some rules,
+   such as those for `form`, `.btn`, and `.visuallyHidden`, also apply to the
+   rest of the app. The package's full CSS is at
+   https://cdn.jsdelivr.net/npm/library-simplified-reusable-components@1.3.18/dist/reusable-components.css */
 .visuallyHidden {
   border: 0;
   clip: rect(0 0 0 0);

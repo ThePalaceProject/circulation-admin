@@ -63,7 +63,7 @@ Do not add legacy React context (`contextTypes`, `childContextTypes`, `getChildC
   - Hooks are available but many components predate hooks.
   - Updates are batched, so don't read Redux-derived props right after an awaited dispatch; use the thunk's resolved value or `componentDidUpdate`.
 - Bootstrap 3 via react-bootstrap for UI primitives
-- `Button`, `Form`, and `Panel` come from `src/components/compat/`. They are copies of the components from library-simplified-reusable-components 1.3.18. Their CSS is in `src/stylesheets/reusable-components.css`, a copy of that package's CSS without the rules that this app does not use. To use a class whose rule is not there, copy the rule from the package's `dist/reusable-components.css`. Do not add that package back, because it bundles its own copy of React 16, which React 19 cannot render.
+- `Button`, `Form`, and `Panel` come from `src/components/compat/`. They are copies of the components from library-simplified-reusable-components 1.3.18. Their CSS is in `src/stylesheets/reusable-components.css`, a copy of that package's CSS without the rules that this app does not use. To use a class whose rule is not there, copy the rule from the [package's CSS](https://cdn.jsdelivr.net/npm/library-simplified-reusable-components@1.3.18/dist/reusable-components.css). Do not add that package back, because it bundles its own copy of React 16, which React 19 cannot render.
 - SCSS stylesheets in `src/stylesheets/`
 
 ### Key Entry Points
